@@ -4,8 +4,6 @@
 
 ### I build practical digital tools — from Telegram bots to web and mobile apps.
 
-ابزار دیجیتال کاربردی می‌سازم؛ از بات تلگرام تا وب و اپ.
-
 I work across backend, web, Android, desktop, and automation. My main focus is **Python and FastAPI**, and I use modern AI-assisted workflows to turn ideas into working products faster — while keeping architecture, debugging, and final decisions in my own hands.
 
 ## What I can build
