@@ -1,3 +1,5 @@
+**English** | [فارسی](README-FA.md)
+
 # Hi, I'm Mpyj 👋
 
 ### I build practical digital tools — from Telegram bots to web and mobile apps.
