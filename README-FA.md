@@ -21,7 +21,7 @@
 | پروژه | کاربرد | تکنولوژی |
 |---|---|---|
 | [ConfigDoctor](https://github.com/Mpyj/ConfigDoctor) | تشخیص، تحلیل و کمک به بهبود کانفیگ‌های پروکسی در اندروید | Kotlin |
-| [FormatMaster Bot](https://github.com/Mpyj/format_bot) | بات چندمنظوره تلگرام برای فایل، رسانه، PDF، ابزار شبکه و موارد دیگر | Python, FastAPI |
+| [format_bot](https://github.com/Mpyj/format_bot) | بات چندمنظوره تلگرام برای فایل، رسانه، PDF، ابزار شبکه و موارد دیگر | Python, FastAPI |
 | [Cinemagram](https://github.com/Mpyj/Cinemagram) | پلتفرم فول‌استک فیلم، سریال و انیمه | TypeScript |
 
 ## در حال ساخت
