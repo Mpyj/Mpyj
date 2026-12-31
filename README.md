@@ -21,14 +21,12 @@ I work across backend, web, Android, desktop, and automation. My main focus is *
 | [ConfigDoctor](https://github.com/Mpyj/ConfigDoctor) | Diagnoses, analyzes, and helps heal proxy configurations on Android | Kotlin |
 | [FormatMaster Bot](https://github.com/Mpyj/format_bot) | Multi-purpose Telegram bot for files, media, PDFs, network tools, and more | Python, FastAPI |
 | [Cinemagram](https://github.com/Mpyj/Cinemagram) | Full-stack platform for movies, TV series, and anime | TypeScript |
-| [QuestBoard](https://github.com/Mpyj/Task_Manager) | Gamified task manager with XP, levels, achievements, and streaks | FastAPI, PostgreSQL |
-| [MpyjVPN](https://github.com/Mpyj/MpyjVPN) | Cross-platform VPN client with configuration import and diagnostics | C#, Avalonia |
-| [QuickDrop](https://github.com/Mpyj/quickdrop) | Local file transfer between phone, laptop, and tablet | Rust, Tauri, TypeScript |
 
 ## Also building
 
 - 🧪 **Mpyj Chemistry Lab** — an interactive chemistry workspace with a periodic table, formula calculator, and atom/molecule viewers. *Coming soon.*
 - 📅 **Rooznegar** — a Persian personal planner for Android with reminders, habits, backup, and a Jalali calendar.
+- 🎮 **Telegram game** — a multiplayer fantasy/anime game currently in development.
 
 ## Tech I work with
 
