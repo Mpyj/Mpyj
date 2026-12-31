@@ -23,14 +23,12 @@
 | [ConfigDoctor](https://github.com/Mpyj/ConfigDoctor) | تشخیص، تحلیل و کمک به بهبود کانفیگ‌های پروکسی در اندروید | Kotlin |
 | [FormatMaster Bot](https://github.com/Mpyj/format_bot) | بات چندمنظوره تلگرام برای فایل، رسانه، PDF، ابزار شبکه و موارد دیگر | Python, FastAPI |
 | [Cinemagram](https://github.com/Mpyj/Cinemagram) | پلتفرم فول‌استک فیلم، سریال و انیمه | TypeScript |
-| [QuestBoard](https://github.com/Mpyj/Task_Manager) | مدیریت کار بازی‌وار با XP، مرحله، دستاورد و زنجیره روزهای پیوسته | FastAPI, PostgreSQL |
-| [MpyjVPN](https://github.com/Mpyj/MpyjVPN) | کلاینت VPN چندسکویی با واردکردن کانفیگ و ابزار تشخیص | C#, Avalonia |
-| [QuickDrop](https://github.com/Mpyj/quickdrop) | انتقال محلی فایل بین گوشی، لپ‌تاپ و تبلت | Rust, Tauri, TypeScript |
 
 ## در حال ساخت
 
 - 🧪 **آزمایشگاه شیمی Mpyj** — فضای تعاملی شیمی با جدول تناوبی، ماشین‌حساب فرمول و نمایشگر اتم و مولکول. *به‌زودی.*
 - 📅 **روزنگار** — برنامه‌ریز شخصی فارسی برای اندروید با یادآوری، عادت‌ها، پشتیبان‌گیری و تقویم جلالی.
+- 🎮 **بازی تلگرامی** — بازی چندنفره فانتزی/انیمه‌ای که در حال توسعه است.
 
 ## تکنولوژی‌هایی که با آن‌ها کار می‌کنم
 
