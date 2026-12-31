@@ -19,7 +19,7 @@ I work across backend, web, Android, desktop, and automation. My main focus is *
 | Project | What it does | Stack |
 |---|---|---|
 | [ConfigDoctor](https://github.com/Mpyj/ConfigDoctor) | Diagnoses, analyzes, and helps heal proxy configurations on Android | Kotlin |
-| [FormatMaster Bot](https://github.com/Mpyj/format_bot) | Multi-purpose Telegram bot for files, media, PDFs, network tools, and more | Python, FastAPI |
+| [format_bot](https://github.com/Mpyj/format_bot) | Multi-purpose Telegram bot for files, media, PDFs, network tools, and more | Python, FastAPI |
 | [Cinemagram](https://github.com/Mpyj/Cinemagram) | Full-stack platform for movies, TV series, and anime | TypeScript |
 
 ## Also building
